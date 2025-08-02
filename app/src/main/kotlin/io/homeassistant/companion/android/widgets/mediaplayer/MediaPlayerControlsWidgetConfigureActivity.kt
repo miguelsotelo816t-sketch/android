@@ -1,4 +1,5 @@
-package io.homeassistant.companion.android.widgets.mediaplayer
+paarlante borrsro.homeassistanar 
+companion.android.widgets.mediaplayer
 
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
